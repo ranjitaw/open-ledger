@@ -1,0 +1,88 @@
+<svg width="680" height="740" viewBox="0 0 680 740" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<title>Open Ledger architecture</title>
+<desc>Flow from a Slack DM or slash command through a planner, an authorization gate (with a dashed denial path back to the response), three evidence sources (Slack, GitHub, Jira), an evidence-selection step, and a formatted Slack response.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#5b6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+<style>
+.box { fill: #f5f6f8; stroke: #b8bfc9; stroke-width: 0.5; }
+.blue { fill: #e6f1fb; stroke: #7fb3e0; stroke-width: 0.5; }
+.amber { fill: #fdf1e0; stroke: #e8b568; stroke-width: 0.5; }
+.th { font-size: 14px; font-weight: 500; fill: #1f2430; }
+.ts { font-size: 12px; font-weight: 400; fill: #5b6472; }
+.thb { font-size: 14px; font-weight: 500; fill: #0c447c; }
+.tsb { font-size: 12px; font-weight: 400; fill: #17588f; }
+.tha { font-size: 14px; font-weight: 500; fill: #7a4a06; }
+.tsa { font-size: 12px; font-weight: 400; fill: #92600f; }
+.title { font-size: 20px; font-weight: 600; fill: #1f2430; }
+.subtitle { font-size: 13px; font-weight: 400; fill: #5b6472; }
+.arr { stroke: #8a92a0; stroke-width: 1.5; }
+</style>
+</defs>
+
+<text class="title" x="340" y="30" text-anchor="middle">Open Ledger — architecture</text>
+<text class="subtitle" x="340" y="50" text-anchor="middle">Evidence for retros and 1:1s from Slack, GitHub, and Jira</text>
+
+<rect class="box" x="250" y="80" width="180" height="56" rx="4"/>
+<text class="th" x="340" y="100" text-anchor="middle" dominant-baseline="central">Slack</text>
+<text class="ts" x="340" y="118" text-anchor="middle" dominant-baseline="central">DM or slash command</text>
+
+<line class="arr" x1="340" y1="136" x2="340" y2="164" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="box" x="230" y="166" width="220" height="56" rx="4"/>
+<text class="th" x="340" y="186" text-anchor="middle" dominant-baseline="central">Open Ledger app</text>
+<text class="ts" x="340" y="204" text-anchor="middle" dominant-baseline="central">Slack Bolt, Socket Mode</text>
+
+<line class="arr" x1="340" y1="222" x2="340" y2="250" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="box" x="245" y="252" width="190" height="56" rx="4"/>
+<text class="th" x="340" y="272" text-anchor="middle" dominant-baseline="central">Planner</text>
+<text class="ts" x="340" y="290" text-anchor="middle" dominant-baseline="central">OpenAI LLM picks intent</text>
+
+<line class="arr" x1="340" y1="308" x2="340" y2="336" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="amber" x="245" y="338" width="190" height="56" rx="4"/>
+<text class="tha" x="340" y="358" text-anchor="middle" dominant-baseline="central">Authorization</text>
+<text class="tsa" x="340" y="376" text-anchor="middle" dominant-baseline="central">self or manager only</text>
+
+<line class="arr" x1="340" y1="394" x2="140" y2="428" marker-end="url(#arrow)" fill="none"/>
+<line class="arr" x1="340" y1="394" x2="340" y2="428" marker-end="url(#arrow)" fill="none"/>
+<line class="arr" x1="340" y1="394" x2="540" y2="428" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="blue" x="50" y="430" width="180" height="56" rx="4"/>
+<text class="thb" x="140" y="450" text-anchor="middle" dominant-baseline="central">Slack search</text>
+<text class="tsb" x="140" y="468" text-anchor="middle" dominant-baseline="central">Real-Time Search API</text>
+
+<rect class="blue" x="250" y="430" width="180" height="56" rx="4"/>
+<text class="thb" x="340" y="450" text-anchor="middle" dominant-baseline="central">GitHub</text>
+<text class="tsb" x="340" y="468" text-anchor="middle" dominant-baseline="central">official MCP server</text>
+
+<rect class="blue" x="450" y="430" width="180" height="56" rx="4"/>
+<text class="thb" x="540" y="450" text-anchor="middle" dominant-baseline="central">Jira</text>
+<text class="tsb" x="540" y="468" text-anchor="middle" dominant-baseline="central">Rovo MCP server</text>
+
+<line class="arr" x1="140" y1="486" x2="340" y2="518" marker-end="url(#arrow)" fill="none"/>
+<line class="arr" x1="340" y1="486" x2="340" y2="518" marker-end="url(#arrow)" fill="none"/>
+<line class="arr" x1="540" y1="486" x2="340" y2="518" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="box" x="240" y="520" width="200" height="56" rx="4"/>
+<text class="th" x="340" y="540" text-anchor="middle" dominant-baseline="central">Evidence selection</text>
+<text class="ts" x="340" y="558" text-anchor="middle" dominant-baseline="central">ranked, capped, cited</text>
+
+<line class="arr" x1="340" y1="576" x2="340" y2="604" marker-end="url(#arrow)" fill="none"/>
+
+<rect class="box" x="230" y="606" width="220" height="56" rx="4"/>
+<text class="th" x="340" y="626" text-anchor="middle" dominant-baseline="central">Slack response</text>
+<text class="ts" x="340" y="644" text-anchor="middle" dominant-baseline="central">numbered evidence + links</text>
+
+<path d="M435 366 L655 366 L655 634 L451 634" fill="none" stroke="#8a92a0" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text class="ts" x="620" y="358" text-anchor="middle">not</text>
+<text class="ts" x="620" y="372" text-anchor="middle">authorized</text>
+
+<rect class="blue" x="230" y="700" width="12" height="12" rx="2"/>
+<text class="ts" x="250" y="706" dominant-baseline="central">external evidence source</text>
+
+<rect class="amber" x="230" y="720" width="12" height="12" rx="2"/>
+<text class="ts" x="250" y="726" dominant-baseline="central">authorization gate (dashed = denied)</text>
+</svg>
