@@ -8,8 +8,8 @@ TEAM = {
     "jpwilling":  {"slack_user_id": "U0BGCJ8NLLE",  "github_login": None,  "jira_email": "jpwilling@gmail.com", "manager": "sd0bg6rh1xtm_user"},
     "tim_smith":    {"slack_user_id": "U0BFYMEQBB9",    "github_login": "timsmith34", "jira_email": "tushi238@gmail.com", "manager": "sd0bg6rh1xtm_user"},
     "phillip_lim": {"slack_user_id": "U0BGE2U3CR0", "github_login": "philiplim23", "jira_email": None, "manager": "sd0bg6rh1xtm_user"},
-    "testing@devpost.com":    {"slack_user_id": "U0BGHPV985S",    "github_login": None,    "jira_email": None, "manager": None},
-    "slackhack@salesforce.com":   {"slack_user_id": "U0BGHPWSWF6",   "github_login": None,   "jira_email": None, "manager": None},
+    "testing@devpost.com":    {"slack_user_id": "U0BHY5CDZS4",    "github_login": None,    "jira_email": None, "manager": None},
+    "slackhack@salesforce.com":   {"slack_user_id": "U0BH7GVV276",   "github_login": None,   "jira_email": None, "manager": None},
     "rosario_bennet":   {"slack_user_id": "U0BGE2RNFNE",   "github_login": None, "jira_email": None, "manager": None},
     "sue_marketing":    {"slack_user_id": "U0BGAPE5YDT",    "github_login": None, "jira_email": None, "manager": "sd0bg6rh1xtm_user"},
 }
